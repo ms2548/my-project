@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Minimal Layout</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Pretendard', sans-serif;
+      background: #111827;
+      color: #f9fafb;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .wrapper {
+      max-width: 1200px;
+      width: 100%;
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: 1fr;
+    }
+
+    .panel {
+      background: #1f2937;
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.6),
+        -8px -8px 20px rgba(255, 255, 255, 0.03);
+      transition: transform 0.3s ease;
+    }
+
+    .panel:hover {
+      transform: translateY(-6px);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      letter-spacing: -1px;
+    }
+
+    h2 {
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #e5e7eb;
+    }
+
+    p {
+      font-size: clamp(1rem, 1.5vw, 1.1rem);
+      line-height: 1.8;
+      color: #9ca3af;
+    }
+
+    /* 태블릿 */
+    @media (min-width: 768px) {
+      .wrapper {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* 데스크톱 */
+    @media (min-width: 1100px) {
+      .wrapper {
+        grid-template-columns: 2fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="panel">
+      <h1>Dark Modern Experience</h1>
+      <p>
+        This layout focuses on deep contrast, soft shadows, and clean spacing.
+        Designed for a premium and minimal aesthetic across mobile, tablet,
+        and desktop environments.
+      </p>
+    </div>
+
+    <div class="panel">
+      <h2>Fluid Responsive Layout</h2>
+      <p>
+        Built with CSS Grid and clamp-based typography to ensure consistent
+        scaling and balanced proportions across every screen size.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
